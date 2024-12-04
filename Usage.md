@@ -1,5 +1,4 @@
-[FinaleToolkit](https://epifluidlab.github.io/FinaleToolkit/_images/finaletoolkit_structure.png) is designed to take `five` different types of files, it is also designed to output `seven` different fragmentation features.
-
+[FinaleToolkit](https://epifluidlab.github.io/FinaleToolkit/_images/finaletoolkit_structure.png) is designed to take various different types of files, it is also designed to output various different fragmentation features.
 
 We have created the following table to guide your usage of FinaleToolkit.
 | | Fragment Length | Coverage | End Motifs | Motif Diversity Score | Windowed Protection Score | DELFI | Cleavage Profile |
