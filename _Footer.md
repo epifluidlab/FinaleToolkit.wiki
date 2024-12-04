@@ -1,1 +1,1 @@
-<img alt="EpiFluidLab Logo" src="https://epifluidlab.github.io/images/logo.epifluid.png" height="40"> ‎ 
+<img alt="EpiFluidLab Logo" src="https://epifluidlab.github.io/images/logo.epifluid.png" height="40">
