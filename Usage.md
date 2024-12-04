@@ -9,3 +9,5 @@ We have created the following table to guide your usage of FinaleToolkit.
 | **CRAM** | CFL | CC | CEM | CMDS | CWPS | CD | CCP |
 | **FRAG** | FFL | FC | FEM | FMDS | FWPS | FD | FCP |
 | **BED** | BEDFL | BEDC | BEDEM | BEDMDS | BEDWPS | BEDD | BEDCP |
+
+https://northwestern.zoom.us/j/97558671748
