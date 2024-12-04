@@ -3,4 +3,3 @@
 ## BAM
 ## CRAM
 ## FRAG
-## BED
