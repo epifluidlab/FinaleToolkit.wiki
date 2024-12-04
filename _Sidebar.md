@@ -2,3 +2,4 @@
 
 * [Introduction](https://github.com/epifluidlab/FinaleToolkit/wiki/)
 * [Quick Start](https://github.com/epifluidlab/FinaleToolkit/wiki/Quick-Start)
+* [Usage](https://github.com/epifluidlab/FinaleToolkit/wiki/Usage)
