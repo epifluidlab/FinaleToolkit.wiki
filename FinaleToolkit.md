@@ -1,3 +1,4 @@
+# FinaleToolkit
 ![FinaleToolkit Structure](https://epifluidlab.github.io/FinaleToolkit/_images/finaletoolkit_structure.png)
 
 ## What is FinaleToolkit?
