@@ -1,1 +1,1 @@
-![EpiFluidLab Logo](https://epifluidlab.github.io/images/logo.epifluid.png)
+<img alt="EpiFluidLab Logo" src="https://epifluidlab.github.io/images/logo.epifluid.png" height="40"> ‎ 
