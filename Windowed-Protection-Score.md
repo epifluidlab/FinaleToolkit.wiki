@@ -21,3 +21,17 @@ finaletoolkit wps \
 
 #### What can you do with such a bigWig file? Check out [`agg-bw`](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions#lets-say-that-we-want-to-combine-the-cleavage-proportion-interval-data-that-we-generated-in-cleavage-proportion)!
 
+### Let's adjust our calculated Windowed Protection Score (`adjust-wps`) using the default parameters described in [`Snyder et al. 2016`](https://doi.org/10.1016/j.cell.2015.11.050).
+
+```bash
+finaletoolkit adjust-wps \
+    tss.hg19.2kb.chr22.wps.bw \
+    tss.hg19.intervals.chr22.bed \
+    hg19.chrom.sizes \
+    -i 4000 \
+    -o tss.hg19.2kb.chr22.wps.adjusted.bw
+````
+
+#### Your output bigWig file should look something like this:
+
+![Visualization of bigWig file in UCSC Genome Browser](https://bananasrlowkeygood.github.io/ftk-tutorial/adjustedwps.png)
