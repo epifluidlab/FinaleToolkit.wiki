@@ -5,7 +5,7 @@
 
 ```bash
 finaletoolkit coverage \
-    BH01.hg19.mdups.chr22.frag.bed.gz \
+    BH01.hg19.mdups.chr22.frag.gz \
     100kb.chr22.bins \
     -n \
     -s 1e6 \
