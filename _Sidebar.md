@@ -12,4 +12,5 @@
    * [Windowed Protection Score](https://github.com/epifluidlab/FinaleToolkit/wiki/Windowed-Protection-Score)
    * [DELFI](https://github.com/epifluidlab/FinaleToolkit/wiki/DELFI)
    * [Cleavage Profile](https://github.com/epifluidlab/FinaleToolkit/wiki/Cleavage-Profile)
+   * [Miscellaneous Utility Functions](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions)
 * [Issues](https://github.com/epifluidlab/FinaleToolkit/wiki/Issues)
