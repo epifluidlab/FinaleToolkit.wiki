@@ -1,18 +1,37 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
-#### From our `input_file`, let's retrieve the distribution of fragment lengths (`frag-length-bins`) from fragments that have a MAPQ score greater than 30 (`-q 30`), and whose midpoints (`--intersect_policy midpoint`) are on the interval chr22:40000000-50000000 (`--contig 22`, `--start 40000000`, `--stop 50000000`)
+#### From our `input_file`, let's retrieve the 5bp binned (`--bin-size 5`) distribution of fragment lengths (`frag-length-bins`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on the interval chr22:40000000-41000000 (`-c 22`, `-S 40000000`, `-E 41000000 `)
 
 ```bash
 finaletoolkit frag-length-bins BH01.hg19.mdups.chr22.bam \
   -q 30 \
-  --intersect_policy midpoint \
-  --contig 22 \
-  --start 40000000 \
-  --stop 50000000 \
-  -o chr22.s40Mb.e50Mb.tsv
+  --bin-size 10 \
+  -p midpoint \
+  -min 50 \
+  -max 350 \
+  -c 22 \
+  -S 40000000 \
+  -E 41000000 \
+  -o chr22.s40Mb.e41Mb.tsv \
+  --histogram-path chr22.s40Mb.e41Mb.png \
 ```
 
-#### Our output should look something like this:
+#### Our TSV output should look something like this:
 ```tsv
+min	max	count
+62	72	10
+72	82	22
+82	92	11
+92	102	401
+102	112	3541
+112	122	5065
+122	132	7656
+132	142	15927
+142	152	27321
+152	162	41631
+162	172	72251
 ```
+
+#### Our PNG histogram output should look something like this:
+![Histogram](https://bananasrlowkeygood.github.io/ftk-tutorial/chr22.s40Mb.e41Mb.png)
