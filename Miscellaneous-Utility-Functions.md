@@ -9,4 +9,16 @@ finaletoolkit filter-bam \
     -o BH01.hg19.mdups.chr22.filtered.bam
 ```
 
-###
+### Let's say that we want to combine the cleavage-proportion interval data that we generated in [`cleavage-proportion`](https://github.com/epifluidlab/FinaleToolkit/wiki/Cleavage-Profile#lets-calculate-the-cleavage-profile-cleavage-profile-for-the-intervals-2kb-to-the-left-and-right--l-2000--r-2000-of-tss-sites-bins-across-chr22-using-only-fragments-with-a-mapq-of-30-or-greater--q-30-and-length-between-50bp-and-350bp--min-50--max-350)
+
+```bash
+finaletoolkit agg-bw \
+    tss.hg19.2kb.chr22.bw \
+    tss.hg19.intervals.chr22.bed \
+    -o tss.wig
+    --mean
+```
+
+#### Visualizing this output WIG file should look something like this.
+
+![TSS Motifs and the CP](https://bananasrlowkeygood.github.io/ftk-tutorial/TSS_CP.png)
