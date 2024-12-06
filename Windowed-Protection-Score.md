@@ -1,7 +1,23 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
-## SAM
-## BAM
-## CRAM
-## FRAG
+### Let's calculate the Windowed Protection Score (`wps`) for the TSS shore (+/- 2kb) sites (`-i 4000`) with a sliding window of 120bp (`-W 120`) using fragments of size 50bp to 350bp (`-min 50`, `-max 350`) and have a MAPQ of 30 or greater (`-q 30`).
+
+```bash
+finaletoolkit wps \
+    BH01.hg19.mdups.chr22.frag.gz \
+    tss.hg19.intervals.chr22.bed \
+    -i 4001 \
+    -W 120 \
+    -min 50 \
+    -max 350 \
+    -q 30 \
+    -o tss.hg19.2kb.chr22.wps.bw
+```
+
+#### Your output bigWig file should look something like this:
+
+![Visualization of bigWig file in UCSC Genome Browser](https://bananasrlowkeygood.github.io/ftk-tutorial/wps.png)
+
+#### What can you do with such a bigWig file? Check out [`agg-bw`](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions#lets-say-that-we-want-to-combine-the-cleavage-proportion-interval-data-that-we-generated-in-cleavage-proportion)!
+
