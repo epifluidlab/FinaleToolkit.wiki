@@ -1,7 +1,7 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
-### Let's calculate the cleavage profile (`cleavage-profile`) for the intervals 2kb to the left and right (`-l 2000`, `-r 2000`) of TSS sites bins across chr22, using only fragments with a MAPQ of 30 or greater (`-q 30`) and length between 50bp and 350bp (`-min 50`, `-max 350`).
+### Let's calculate the cleavage profile (`cleavage-profile`) for the intervals 2kb to the left and right (`-l 2000`, `-r 2000`) of TSS sites across chr22, using only fragments with a MAPQ of 30 or greater (`-q 30`) and length between 50bp and 350bp (`-min 50`, `-max 350`).
 
 ```bash
 finaletoolkit cleavage-profile \
