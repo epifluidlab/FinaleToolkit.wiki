@@ -19,3 +19,5 @@ finaletoolkit cleavage-profile \
 #### Your output bigWig file should look something like this:
 
 ![Visualization of bigWig file in UCSC Genome Browser](https://bananasrlowkeygood.github.io/ftk-tutorial/cleavage-profile.png)
+
+#### What can you do with such a bigWig file? Check out [`agg-bw`](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions#lets-say-that-we-want-to-combine-the-cleavage-proportion-interval-data-that-we-generated-in-cleavage-proportion)!
