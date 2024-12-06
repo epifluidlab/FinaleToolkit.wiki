@@ -1,7 +1,21 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
-## SAM
-## BAM
-## CRAM
-## FRAG
+### Let's calculate the cleavage profile (`cleavage-profile`) for the intervals 2kb to the left and right (`-l 2000`, `-r 2000`) of TSS sites bins across chr22, using only fragments with a MAPQ of 30 or greater (`-q 30`) and length between 50bp and 350bp (`-min 50`, `-max 350`).
+
+```bash
+finaletoolkit cleavage-profile \
+    BH01.hg19.mdups.chr22.frag.gz \
+    tss.hg19.chr22.bed \
+    hg19.chrom.sizes \
+    tss.hg19.2kb.chr22.bw \
+    -l 2000 \
+    -r 2000 \
+    -q 30 \
+    -min 50 \
+    -max 350 \
+```
+
+#### Your output bigWig file should look something like this:
+
+![Visualization of bigWig file in UCSC Genome Browser](https://bananasrlowkeygood.github.io/ftk-tutorial/cleavage-profile.png)
