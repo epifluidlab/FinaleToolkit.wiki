@@ -3,7 +3,7 @@
 * [Introduction](https://github.com/epifluidlab/FinaleToolkit/wiki/)
 * [Quick Start](https://github.com/epifluidlab/FinaleToolkit/wiki/Quick-Start)
 * [Input Data](https://github.com/epifluidlab/FinaleToolkit/wiki/Input-Data)
-* [Features](https://github.com/epifluidlab/FinaleTookit/wiki/Features)
+* [Features](https://github.com/epifluidlab/FinaleToolkit/wiki/Features)
 * [Usage](https://github.com/epifluidlab/FinaleToolkit/wiki/Usage)
    * [Fragment Length](https://github.com/epifluidlab/FinaleToolkit/wiki/Fragment-Length)
    * [Coverage](https://github.com/epifluidlab/FinaleToolkit/wiki/Coverage)
