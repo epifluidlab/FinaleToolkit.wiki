@@ -1,7 +1,26 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
-## SAM
-## BAM
-## CRAM
-## FRAG
+### Let's retrieve the fragment number statistics (`coverage`), normalized (`-n`) for reads per million (`--scale 1000000`) from fragments that have a MAPQ score greater than 40 (`-q 40`), a minimum length of 25bp (`-min 25`), a maximum length of 250bp (`-max 250`) and whose have any overlap (`-p any`) on 100kb intervals across chr22. 
+
+```bash
+finaletoolkit coverage \
+    BH01.hg19.mdups.chr22.frag.bed.gz \
+    100kb.chr22.bins \
+    -n \
+    -s 1e6 \
+    -q 40 \
+    -min 25 \
+    -max 250 \
+    -p any \
+    -o 100kb.chr22.coverage.bed \
+```
+
+#### Our TSV output should look something like this:
+```tsv
+22	19100000	19200000	.	2678.5778963551393
+22	19200000	19300000	.	3217.2281910247116
+22	19300000	19400000	.	3094.6388136171536
+22	19400000	19500000	.	2847.2311610309916
+22	19500000	19600000	.	3069.3779722119602
+```
