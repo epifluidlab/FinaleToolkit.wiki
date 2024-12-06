@@ -7,7 +7,7 @@
 finaletoolkit wps \
     BH01.hg19.mdups.chr22.frag.gz \
     tss.hg19.intervals.chr22.bed \
-    -i 4001 \
+    -i 4000 \
     -W 120 \
     -min 50 \
     -max 350 \
