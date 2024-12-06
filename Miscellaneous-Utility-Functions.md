@@ -19,6 +19,6 @@ finaletoolkit agg-bw \
     --mean
 ```
 
-#### Visualizing this output WIG file should look something like this.
+#### Visualizing this output WIG file should look something like this. Because of the fair amount of noise in the data, this visualization has a running median filter of size 50.
 
 ![TSS Motifs and the CP](https://bananasrlowkeygood.github.io/ftk-tutorial/TSS_CP.png)
