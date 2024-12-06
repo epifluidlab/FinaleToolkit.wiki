@@ -13,8 +13,8 @@ finaletoolkit frag-length-bins BH01.hg19.mdups.chr22.bam \
   -c 22 \
   -S 40000000 \
   -E 41000000 \
-  -o chr22.s40Mb.e41Mb.tsv \
-  --histogram-path chr22.s40Mb.e41Mb.png \
+  -o chr22.s40Mb.e41Mb.b10.tsv \
+  --histogram-path chr22.s40Mb.e41Mb.b10.png \
 ```
 
 #### Our TSV output should look something like this:
@@ -34,4 +34,4 @@ min	max	count
 ```
 
 #### Our PNG histogram output should look something like this:
-![Histogram](https://bananasrlowkeygood.github.io/ftk-tutorial/chr22.s40Mb.e41Mb.png)
+![Histogram](https://bananasrlowkeygood.github.io/ftk-tutorial/chr22.s40Mb.e41Mb.b10.png)
