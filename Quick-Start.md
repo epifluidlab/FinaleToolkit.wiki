@@ -10,7 +10,7 @@ conda activate FTK
 2. Install the package using `pip`.
 
 ```python
-pip install FinaleToolkit
+pip install finaletoolkit
 ```
 
 3. Run `finaletoolkit` in your command-line interface. Your output should look like this:
