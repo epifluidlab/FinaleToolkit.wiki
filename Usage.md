@@ -4,6 +4,8 @@
 * [`cleavage-profile`](https://github.com/epifluidlab/FinaleToolkit/wiki/Cleavage-Profile#cleavage-profile)
 * [`end-motifs`](https://github.com/epifluidlab/FinaleToolkit/wiki/End-Motifs#end-motifs)
 * [`interval-end-motifs`](https://github.com/epifluidlab/FinaleToolkit/wiki/End-Motifs#interval-end-motifs)
+* [`wps`](https://github.com/epifluidlab/FinaleToolkit/wiki/Windowed-Protection-Score#wps)
+* [`adjust-wps`](https://github.com/epifluidlab/FinaleToolkit/wiki/Windowed-Protection-Score#adjust-wps)
 * [`mds`](https://github.com/epifluidlab/FinaleToolkit/wiki/Motif-Diversity-Score#mds)
 * [`interval-mds`](https://github.com/epifluidlab/FinaleToolkit/wiki/Motif-Diversity-Score#interval-mds)
 * [`gap-bed`](https://github.com/epifluidlab/FinaleToolkit/wiki/DELFI#gap-bed)
