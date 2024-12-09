@@ -2,7 +2,7 @@
 
 ### Fragment Length
 
-**FinaleToolkit** can calculate the fragment length distribution and summary statistics of cell-free DNA fragments.
+**FinaleToolkit** can calculate the fragment length distribution and summary statistics of cell-free DNA fragments genome-wide and across intervals.
 
 ---
 
