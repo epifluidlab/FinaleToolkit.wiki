@@ -1,6 +1,7 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
+## `gap-bed`
 ### Running DELFI usually requires a GAP track. 
 
 ```bash
@@ -17,6 +18,7 @@ Our output should look something like this:
 1	124535434	142535434	heterochromatin
 ```
 
+## `delfi`
 ### Let's calculate DELFI (`delfi`) over 100kb bins across chr22, without merging the bins (`--no-merge-bins`), using only fragments with a MAPQ of 30 or greater (`-q 30`).
 
 ```bash
