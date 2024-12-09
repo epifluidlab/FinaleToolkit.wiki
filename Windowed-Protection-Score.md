@@ -13,7 +13,9 @@ finaletoolkit wps \
     -min 50 \
     -max 350 \
     -q 30 \
-    -o tss.hg19.2kb.chr22.wps.bw
+    -o tss.hg19.2kb.chr22.wps.bw \
+    -w 1 \
+    -v
 ```
 
 #### Your output bigWig file should look something like this:
@@ -31,7 +33,12 @@ finaletoolkit adjust-wps \
     tss.hg19.intervals.chr22.bed \
     hg19.chrom.sizes \
     -i 4000 \
-    -o tss.hg19.2kb.chr22.wps.adjusted.bw
+    -o tss.hg19.2kb.chr22.wps.adjusted.bw \
+    -m 1000 \
+    -s 21 \
+    -p 2 \
+    -w 1 \
+    -v
 ````
 
 #### Your output bigWig file should look something like this:
