@@ -10,6 +10,8 @@ finaletoolkit end-motifs BH01.hg19.mdups.chr22.bam hg19.2bit \
   -q 30 \
   -k 5 \
   -o BH01.chr22.em.tsv \
+  -w 1 \
+  -v
 ```
 
 #### Our TSV output should look something like this:
@@ -30,6 +32,8 @@ finaletoolkit interval-end-motifs BH01.hg19.mdups.chr22.frag.gz hg19.2bit 100kb.
   -min 50 \
   -max 250 \
   -o BH01.100kb.chr22.em.tsv \
+  -w 1 \
+  -v
 ```
 
 #### Our TSV output should look something like this:
