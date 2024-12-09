@@ -15,6 +15,8 @@ finaletoolkit cleavage-profile \
     -q 30 \
     -min 50 \
     -max 350 \
+    -w 1 \
+    -v
 ```
 
 #### Your output bigWig file should look something like this:
