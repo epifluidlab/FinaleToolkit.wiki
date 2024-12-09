@@ -15,6 +15,7 @@ finaletoolkit frag-length-bins BH01.hg19.mdups.chr22.bam \
   -E 41000000 \
   -o chr22.s40Mb.e41Mb.b10.tsv \
   --histogram-path chr22.s40Mb.e41Mb.b10.png \
+  -v
 ```
 
 #### Our TSV output should look something like this:
@@ -46,6 +47,8 @@ finaletoolkit frag-length-intervals BH01.hg19.mdups.chr22.cram 100kb.chr22.bins 
   -min 50 \
   -max 350 \
   -o 100kb.chr22.bed \
+  -w 1 \
+  -v
 ```
 
 #### Our TSV output should look something like this:
