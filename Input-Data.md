@@ -2,10 +2,6 @@
 
 **FinaleToolkit** is compatible with almost any paired-end sequence data.
 
-## SAM
-
-A Sequence Alignment Map (SAM) file is a human-readable file format that stores the results of sequence alignment. It contains information about the alignment of each read to the reference genome, as well as information about the read itself.
-
 ## BAM
 
 A Binary Alignment Map (BAM) file provides the same information as a SAM file but in a binary format. This can save space on disk but is not human-readable.
@@ -25,7 +21,7 @@ A fragment file (`.frag.gz`) is derived from information in a BAM file. It is a 
 - `mapq`: The mapping quality of the fragment.  
 - `strand`: The strand of the fragment, which can be either `+` or `-`.
 
-**FinaleToolkit** requires that fragment files be Tabix indexed. Therefore, you should have an associated `.frag.gz.tbi` file in the same directory as your input data.
+**FinaleToolkit** requires that fragment files be Tabix indexed. Therefore, you should have an associated `.frag.gz.tbi` file in the same directory as your input data. We encourage you to use our comprehensive database, FinaleDB, to access relevant fragment files. Learn more about FinaleDB [here](http://finaledb.research.cchmc.org).
 
 ### Example Fragment File
 
