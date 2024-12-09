@@ -7,7 +7,9 @@ finaletoolkit filter-bam \
     -q 30 \
     -min 50 \
     -max 350 \
-    -o BH01.hg19.mdups.chr22.filtered.bam
+    -o BH01.hg19.mdups.chr22.filtered.bam \
+    -w 1 \
+    -v
 ```
 
 ## `agg-bw`
