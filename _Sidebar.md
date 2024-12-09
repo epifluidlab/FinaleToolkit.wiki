@@ -4,7 +4,7 @@
 * [Quick Start](https://github.com/epifluidlab/FinaleToolkit/wiki/Quick-Start)
 * [Input Data](https://github.com/epifluidlab/FinaleToolkit/wiki/Input-Data)
 * [Features](https://github.com/epifluidlab/FinaleToolkit/wiki/Features)
-* [Documentation](https://github.com/epifluidlab/FinaleToolkit/wiki/Documentation)
+* [CLI/API Documentation](https://github.com/epifluidlab/FinaleToolkit/wiki/CLI-API-Documentation)
 * [Usage](https://github.com/epifluidlab/FinaleToolkit/wiki/Usage)
    * [Fragment Length](https://github.com/epifluidlab/FinaleToolkit/wiki/Fragment-Length)
    * [Coverage](https://github.com/epifluidlab/FinaleToolkit/wiki/Coverage)
