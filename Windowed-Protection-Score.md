@@ -1,6 +1,7 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
+## `wps`
 ### Let's calculate the Windowed Protection Score (`wps`) for the TSS shore (+/- 2kb) sites (`-i 4000`) with a sliding window of 120bp (`-W 120`) using fragments of size 50bp to 350bp (`-min 50`, `-max 350`) and have a MAPQ of 30 or greater (`-q 30`).
 
 ```bash
@@ -21,6 +22,7 @@ finaletoolkit wps \
 
 #### What can you do with such a bigWig file? Check out [`agg-bw`](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions#lets-say-that-we-want-to-combine-the-cleavage-proportion-interval-data-that-we-generated-in-cleavage-proportion)!
 
+## `adjust-wps`
 ### Let's adjust our calculated Windowed Protection Score (`adjust-wps`) using the default parameters described in [`Snyder et al. 2016`](https://doi.org/10.1016/j.cell.2015.11.050).
 
 ```bash
