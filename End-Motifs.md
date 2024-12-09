@@ -1,6 +1,7 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
+## `end-motifs`
 ### Let's retrieve the 5' end 5-mer (`-k 5`) motif frequency (`end-motifs`) from fragments that have a MAPQ score greater than 30 (`-q 30`).
 
 
@@ -19,6 +20,7 @@ AACAC	0.0005582025168567324
 AACAG	0.0007852540545502932
 ```
 
+## `interval-end-motifs`
 ### Let's retrieve the 5' end 4-mer (`-k 4`) motif frequency across intervals (`interval-end-motif`) of size 100kb across chr22 from fragments that have a MAPQ score greater than 30 (`-q 30`), are longer than 50 bp (`-min 50`), and shorter than 250bp (`-max 250`).
 
 ```bash
