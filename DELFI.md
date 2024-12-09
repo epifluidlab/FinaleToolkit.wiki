@@ -1,8 +1,9 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
+## Prerequisite:
 ## `gap-bed`
-### Running DELFI usually requires a GAP track. 
+### Running DELFI usually requires a GAP track. This is a hard-coded function that supports the following genomes: `hg19`, `b37`, `human_g1k_v37`, `hg38`, `GRCh38`
 
 ```bash
 finaletoolkit gap-bed human_g1k_v37 hg19.gap.bed
@@ -18,6 +19,8 @@ Our output should look something like this:
 1	124535434	142535434	heterochromatin
 ```
 
+***
+
 ## `delfi`
 ### Let's calculate DELFI (`delfi`) over 100kb bins across chr22, without merging the bins (`--no-merge-bins`), using only fragments with a MAPQ of 30 or greater (`-q 30`).
 
@@ -31,7 +34,9 @@ finaletoolkit delfi \
     -g hg19.gap.bed \
     --no-merge-bins \
     -q 30 \
-    -o BH01.chr22.delfi.bed
+    -o BH01.chr22.delfi.bed \
+    -w 1 \
+    -v
 ```
 
 ### Our TSV output should look something like this:
