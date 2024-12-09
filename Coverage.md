@@ -15,6 +15,8 @@ finaletoolkit coverage \
     -max 250 \
     -p any \
     -o 100kb.chr22.coverage.bed \
+    -w 1 \
+    -v
 ```
 
 #### Our TSV output should look something like this:
