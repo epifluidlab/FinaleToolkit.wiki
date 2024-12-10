@@ -14,4 +14,5 @@
    * [DELFI](https://github.com/epifluidlab/FinaleToolkit/wiki/DELFI)
    * [Cleavage Profile](https://github.com/epifluidlab/FinaleToolkit/wiki/Cleavage-Profile)
    * [Miscellaneous Utility Functions](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions)
+* [Reproducing Manuscript Figures](https://github.com/epifluidlab/FinaleToolkit/wiki/Reproducing-Manuscript-Figures)
 * [Issues](https://github.com/epifluidlab/FinaleToolkit/wiki/Issues)
