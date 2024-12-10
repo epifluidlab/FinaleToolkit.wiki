@@ -1,7 +1,6 @@
 * [`2a`](https://github.com/epifluidlab/FinaleToolkit/wiki/2a)
 * [`2b`](https://github.com/epifluidlab/FinaleToolkit/wiki/2b)
-* [`2c`](https://github.com/epifluidlab/FinaleToolkit/wiki/2c)
-* [`2d`](https://github.com/epifluidlab/FinaleToolkit/wiki/2d)
+* [`2c and 2d`](https://github.com/epifluidlab/FinaleToolkit/wiki/2c2d)
 * [`3a`](https://github.com/epifluidlab/FinaleToolkit/wiki/3a)
 * [`3b`](https://github.com/epifluidlab/FinaleToolkit/wiki/3b)
 * [`3c`](https://github.com/epifluidlab/FinaleToolkit/wiki/3c)
