@@ -1,3 +1,4 @@
+The following pages give detailed, step-by-step instructions on generating the subfigures in our manuscript.
 * [`2a`](https://github.com/epifluidlab/FinaleToolkit/wiki/2a)
 * [`2b`](https://github.com/epifluidlab/FinaleToolkit/wiki/2b)
 * [`2c and 2d`](https://github.com/epifluidlab/FinaleToolkit/wiki/2c2d)
