@@ -9,3 +9,4 @@
 * [`4b`](https://github.com/epifluidlab/FinaleToolkit/wiki/4b)
 * [`4c`](https://github.com/epifluidlab/FinaleToolkit/wiki/4c)
 * [`4d`](https://github.com/epifluidlab/FinaleToolkit/wiki/4d)
+* [`4e`](https://github.com/epifluidlab/FinaleToolkit/wiki/4e)
