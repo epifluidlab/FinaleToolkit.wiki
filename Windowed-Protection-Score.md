@@ -8,6 +8,7 @@
 finaletoolkit wps \
     BH01.hg19.mdups.chr22.frag.gz \
     tss.hg19.intervals.chr22.bed \
+    -c data/hg19.chrom.sizes \
     -i 4000 \
     -W 120 \
     -min 50 \
