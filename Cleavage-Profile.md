@@ -8,8 +8,8 @@
 finaletoolkit cleavage-profile \
     BH01.hg19.mdups.chr22.frag.gz \
     tss.hg19.chr22.bed \
-    hg19.chrom.sizes \
     tss.hg19.2kb.chr22.bw \
+    -c hg19.chrom.sizes \
     -l 2000 \
     -r 2000 \
     -q 30 \
