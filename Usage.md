@@ -1,3 +1,7 @@
+Please see the pages listed below for tutorials for each of the fragmentomic features implemented by FinaleToolkit. Refer to our [project website](https://epifluidlab.github.io/FinaleToolkit/) for detailed API documentation and CLI man pages.
+
+We have designed the tutorials below to be feasible for a decently performant PC.
+
 * [`frag-length-bins`](https://github.com/epifluidlab/FinaleToolkit/wiki/Fragment-Length#frag-length-bins)
 * [`frag-length-intervals`](https://github.com/epifluidlab/FinaleToolkit/wiki/Fragment-Length#frag-length-intervals)
 * [`coverage`](https://github.com/epifluidlab/FinaleToolkit/wiki/Coverage#coverage)
