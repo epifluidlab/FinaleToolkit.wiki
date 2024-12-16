@@ -16,7 +16,7 @@ A Compressed Read Alignment Map (CRAM) file is a compressed version of a SAM fil
 
 ## Fragment File
 
-A fragment file (`.frag.gz`) is derived from information in a BAM file. It is a block-gzipped BED3+2 file (similar to a tab-separated value file) that contains the following columns (with one row entry for each fragment): `chrom`, `start`, `stop`, `mapq`, and `strand`.
+A fragment file (`.frag.gz` or `frag.tsv.bgz`) is derived from information in a BAM file. It is a block-gzipped BED3+2 file (similar to a tab-separated value file) that contains the following columns (with one row entry for each fragment): `chrom`, `start`, `stop`, `mapq`, and `strand`.
 
 - `mapq`: The mapping quality of the fragment.  
 - `strand`: The strand of the fragment, which can be either `+` or `-`.
