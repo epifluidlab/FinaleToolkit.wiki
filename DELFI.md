@@ -22,7 +22,7 @@ Our output should look something like this:
 ***
 
 ## `delfi`
-### Let's calculate DELFI (`delfi`) over 100kb bins across chr22, without merging the bins (`--no-merge-bins`), using only fragments with a MAPQ of 30 or greater (`-q 30`).
+### Let's calculate DELFI (`delfi`) over 100kb bins across chr22, without merging the bins (`--no-merge-bins`), using only fragments with a MAPQ of 30 or greater (`-q 30`). We will use the ENCFF001TDO.bed blacklist file (`--blacklist-file`), with the hg19 gap track (`-g`). We will also output (`-o`) the result to BH01.chr22.delfi.bed, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit delfi \
