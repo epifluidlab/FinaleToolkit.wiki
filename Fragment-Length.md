@@ -1,7 +1,7 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 ## `frag-length-bins`
-### Let's retrieve the 10bp binned (`--bin-size 10`) distribution of fragment lengths (`frag-length-bins`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on the interval chr22:40000000-41000000 (`-c 22`, `-S 40000000`, `-E 41000000 `). We will output (`-o`) the TSV to chr22.s40Mb.e41Mb.b10.tsv and the histogram (`--histogram_path`) to chr22.s40Mb.e41Mb.b10.png. We will run the command in verbose mode (`-v`)
+### Let's retrieve the 10bp binned (`--bin-size 10`) distribution of fragment lengths (`frag-length-bins`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on the interval chr22:40000000-41000000 (`-c 22`, `-S 40000000`, `-E 41000000 `). We will output (`-o`) the TSV to chr22.s40Mb.e41Mb.b10.tsv and the histogram (`--histogram_path`) to chr22.s40Mb.e41Mb.b10.png. We will run the command in verbose mode (`-v`).
 
 ```{bash}
 finaletoolkit frag-length-bins BH01.hg19.mdups.chr22.bam \
@@ -38,7 +38,7 @@ min	max	count
 ![Histogram](https://bananasrlowkeygood.github.io/ftk-tutorial/chr22.s40Mb.e41Mb.b10.png)
 
 ## `frag-length-intervals`
-### Let's retrieve the fragment length statistics (`frag-length-intervals`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on 100kb intervals across chr22. 
+### Let's retrieve the fragment length statistics (`frag-length-intervals`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on 100kb intervals across chr22. We will output (`-o`) the data to 100kb.chr22.bed, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit frag-length-intervals BH01.hg19.mdups.chr22.cram 100kb.chr22.bins \
