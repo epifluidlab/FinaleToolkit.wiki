@@ -39,4 +39,4 @@ finaletoolkit agg-bw \
 ```
 ![wps_tss](https://github.com/user-attachments/assets/cccdcc9d-4098-4672-847e-d4f8a474bc4d)
 > [!NOTE]
-> Snyder et al. subtracted a simulated WPS value from the actual WPS results, but we omit this step in this example.
+> Snyder et al. subtracted a simulated WPS value from the actual WPS results, but we omit this step in this example. Additionally, this tutorial only uses chromosome `22` of BH01 for simplicity.
