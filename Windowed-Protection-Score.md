@@ -2,17 +2,17 @@
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
 ## `wps`
-### Let's calculate the Windowed Protection Score (`wps`) for the TSS shore (+/- 2kb) sites (`-i 4000`) with a sliding window of 120bp (`-W 120`) using fragments of size 50bp to 350bp (`-min 50`, `-max 350`) and have a MAPQ of 30 or greater (`-q 30`). We will specify the chromosome sizes (`-c`) from the hg19 genome. We will save the output (`-o`) to tss.hg19.2kb.chr22.wps.bw, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's calculate the Windowed Protection Score (`wps`) for 5 kilobase windows around transcription start sites (`-i 5000`) with a sliding window of 120bp (`-W 120`) using fragments of size 120bp to 180bp (`-min 120`, `-max 180`) and filter for MAPQ of 30 or greater (`-q 30`). We will specify the chromosome sizes (`-c`) from the hg19 genome. We will save the output (`-o`) to tss.hg19.2kb.chr22.wps.bw, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit wps \
     BH01.hg19.mdups.chr22.frag.gz \
     tss.hg19.intervals.chr22.bed \
     -c hg19.chrom.sizes \
-    -i 4000 \
+    -i 5000 \
     -W 120 \
-    -min 50 \
-    -max 350 \
+    -min 120 \
+    -max 180\
     -q 30 \
     -o tss.hg19.2kb.chr22.wps.bw \
     -w 1 \
@@ -23,21 +23,18 @@ finaletoolkit wps \
 
 ![Visualization of bigWig file in UCSC Genome Browser](https://bananasrlowkeygood.github.io/ftk-tutorial/wps.png)
 
-#### What can you do with such a bigWig file? Check out [`agg-bw`](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions#agg-bw)!
-
 ## `adjust-wps`
-### Let's adjust our calculated Windowed Protection Score (`adjust-wps`) using the default parameters described in [`Snyder et al. 2016`](https://doi.org/10.1016/j.cell.2015.11.050).
+### Let's adjust our calculated Windowed Protection Score (`adjust-wps`) using the default parameters described in [`Snyder et al. 2016`](https://doi.org/10.1016/j.cell.2015.11.050). That is, we will adjust the L-WPS result above, which was calculated on 5 kilobase intervals (`-i 5000`), by using a sliding window mean (`--mean`) of 200 nt (`-m 200`) without using a Savitsky-Golay filter. We will save the output (`-o`) to `tss.hg19.5kb.chr22.wps.adjusted.bw`, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit adjust-wps \
-    tss.hg19.2kb.chr22.wps.bw \
+    tss.hg19.5kb.chr22.wps.bw \
     tss.hg19.intervals.chr22.bed \
     hg19.chrom.sizes \
-    -i 4000 \
-    -o tss.hg19.2kb.chr22.wps.adjusted.bw \
-    -m 1000 \
-    -s 21 \
-    -p 2 \
+    -i 5000 \
+    -o tss.hg19.5kb.chr22.wps.adjusted.bw \
+    -m 200 \
+    -S \
     -w 1 \
     -v
 ````
@@ -45,3 +42,5 @@ finaletoolkit adjust-wps \
 #### Your output bigWig file should look something like this:
 
 ![Visualization of bigWig file in UCSC Genome Browser](https://bananasrlowkeygood.github.io/ftk-tutorial/adjustedwps.png)
+
+#### What can you do with such a bigWig file? Check out [`agg-bw`](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions#agg-bw)!
