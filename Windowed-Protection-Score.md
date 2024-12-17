@@ -24,14 +24,14 @@ finaletoolkit wps \
 ![Visualization of bigWig file in UCSC Genome Browser](https://bananasrlowkeygood.github.io/ftk-tutorial/wps.png)
 
 ## `adjust-wps`
-### Let's adjust our calculated Windowed Protection Score (`adjust-wps`) using the default parameters described in [`Snyder et al. 2016`](https://doi.org/10.1016/j.cell.2015.11.050). That is, we will adjust the L-WPS result above, which was calculated on 5 kilobase intervals (`-i 5000`), by using a sliding window mean (`--mean`) of 200 bp (`-m 200`), using a 21 bp Savitsky-Golay filter (`-s 21`). We will save the output (`-o`) to `tss.hg19.5kb.chr22.wps.adjusted.bw`, using one worker (`-w 1`) and verbose mode (`-v`).
+### Using the output from the above, let's adjust our calculated Windowed Protection Score (`adjust-wps`) using the default parameters described in [`Snyder et al. 2016`](https://doi.org/10.1016/j.cell.2015.11.050). That is, we will adjust the L-WPS result above, which was calculated on 5 kilobase intervals (`-i 5000`), by using a sliding window mean (`--mean`) of 200 bp (`-m 200`), using a 21 bp Savitsky-Golay filter (`-s 21`). We will save the output (`-o`) to `tss.hg19.5kb.chr22.wps.adjusted.bw`, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit adjust-wps \
-    tss.hg19.5kb.chr22.wps.bw \
+    tss.hg19.2kb.chr22.wps.bw \
     tss.hg19.intervals.chr22.bed \
     hg19.chrom.sizes \
-    -i 5000 \
+    -i 4000 \
     -o tss.hg19.5kb.chr22.wps.adjusted.bw \
     -m 200 \
     -s 21 \
