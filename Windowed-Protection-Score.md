@@ -32,7 +32,7 @@ finaletoolkit adjust-wps \
     tss.hg19.intervals.chr22.bed \
     hg19.chrom.sizes \
     -i 4000 \
-    -o tss.hg19.5kb.chr22.wps.adjusted.bw \
+    -o tss.hg19.2kb.chr22.wps.adjusted.bw \
     -m 200 \
     -s 21 \
     -w 1 \
