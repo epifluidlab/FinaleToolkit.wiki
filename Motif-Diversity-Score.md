@@ -11,7 +11,7 @@ finaletoolkit mds BH01.chr22.em.tsv
 #### Our output should be:
 
 ```plaintext
-0.9450573289258133
+0.9439263367500222
 ```
 
 ## `interval-mds`
