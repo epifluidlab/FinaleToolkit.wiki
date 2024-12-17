@@ -2,14 +2,14 @@
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
 ## `wps`
-### Let's calculate the Windowed Protection Score (`wps`) for 5 kilobase windows around transcription start sites (`-i 5000`) with a sliding window of 120bp (`-W 120`) using fragments of size 120bp to 180bp (`-min 120`, `-max 180`) and filter for MAPQ of 30 or greater (`-q 30`). We will specify the chromosome sizes (`-c`) from the hg19 genome. We will save the output (`-o`) to tss.hg19.2kb.chr22.wps.bw, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's calculate the Windowed Protection Score (`wps`) for +/- 2 kilobase windows around transcription start sites (`-i 4000`) with a sliding window of 120bp (`-W 120`) using fragments of size 120bp to 180bp (`-min 120`, `-max 180`) and filter for MAPQ of 30 or greater (`-q 30`). We will specify the chromosome sizes (`-c`) from the hg19 genome. We will save the output (`-o`) to tss.hg19.2kb.chr22.wps.bw, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit wps \
     BH01.hg19.mdups.chr22.frag.gz \
     tss.hg19.intervals.chr22.bed \
     -c hg19.chrom.sizes \
-    -i 5000 \
+    -i 4000 \
     -W 120 \
     -min 120 \
     -max 180\
