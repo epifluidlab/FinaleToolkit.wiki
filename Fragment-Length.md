@@ -21,17 +21,12 @@ finaletoolkit frag-length-bins BH01.hg19.mdups.chr22.bam \
 #### Our TSV output should look something like this:
 ```tsv
 min	max	count
-62	72	10
-72	82	22
-82	92	11
-92	102	401
-102	112	3541
-112	122	5065
-122	132	7656
-132	142	15927
-142	152	27321
-152	162	41631
-162	172	72251
+62	71	10
+72	81	22
+82	91	11
+92	101	401
+102	111	3541
+112	121	5065
 ```
 
 #### Our PNG histogram output should look something like this:
