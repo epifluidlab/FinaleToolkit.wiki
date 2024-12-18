@@ -83,10 +83,6 @@ import matplotlib.pyplot as plt
 data = np.genfromtxt("wps_tss.wig", skip_header=1)
 x = np.linspace(-2000, 1999, 4000)
 
-# Apply moving average
-window_size = 50  # Adjust window size for smoothing
-smoothed_data = np.convolve(data, np.ones(window_size)/window_size, mode='valid')
-
 # Create a single subplot
 fig, axes = plt.subplots(figsize=(8, 4), dpi=300)
 
@@ -95,12 +91,12 @@ xticks = [-2000, -1000, 0, 1000, 2000]
 xtick_labels = ['-2kb', '-1kb', '0', '1kb', '2kb']
 
 # Plot the smoothed data
-axes.plot(x[(window_size-1)//2 : -(window_size-1)//2], smoothed_data, color="#C19DB9", linewidth=1.5)
+axes.plot(x, data, color="mediumseagreen", linewidth=1.5)
 axes.axvline(0, color="black", linewidth=0.8)
-axes.set_xlabel("Distance to TSS motif (bp)", fontsize=12)
-axes.set_ylabel("Average Cleavage Proportion", fontsize=12)
+axes.set_xlabel("Distance to TSS motif (bp)", fontsize=10)
+axes.set_ylabel("Adjusted WPS", fontsize=10)
 axes.set_xticks(xticks)
-axes.set_xticklabels(xtick_labels, fontsize=12)
+axes.set_xticklabels(xtick_labels, fontsize=10)
 
 # Hide top and right spines
 axes.spines['top'].set_visible(False)
@@ -112,7 +108,7 @@ plt.tight_layout()
 # Show the plot
 plt.show()
 ```
-![wps_tss](https://github.com/user-attachments/assets/adbe0bf2-4e8a-4f32-a031-52d8dc5885a2)
+![tss_wps_figure](https://github.com/user-attachments/assets/e73929cf-6df0-4ca2-82b6-6c50ae14bb35)
 
 > [!NOTE]
-> Snyder et al. subtracted a simulated WPS value from the actual WPS results, but we omit this step in this example. Additionally, this tutorial only uses chromosome `22` of BH01 for simplicity.
+> *Snyder et al.* subtracted a simulated WPS value from the actual WPS results, but we omit this step in this example. Additionally, this tutorial only uses chromosome `22` of BH01 for simplicity.
