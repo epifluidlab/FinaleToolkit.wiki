@@ -44,4 +44,8 @@ finaletoolkit adjust-wps \
 
 <img width="1433" alt="image" src="https://github.com/user-attachments/assets/12f54bcd-a096-4d50-830a-0c9aa360377d" />
 
+More detail for both raw and adjusted L-WPS at one TSS:
+<img width="1432" alt="image" src="https://github.com/user-attachments/assets/9c6b1222-f623-4638-9bc6-96e1e950a58b" />
+
+
 #### What can you do with such a bigWig file? Check out [`agg-bw`](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions#agg-bw)!
