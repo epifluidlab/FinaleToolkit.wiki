@@ -21,7 +21,7 @@ finaletoolkit wps \
 
 #### Your output bigWig file should look something like this:
 
-![Visualization of bigWig file in UCSC Genome Browser](https://bananasrlowkeygood.github.io/ftk-tutorial/wps.png)
+<img width="1436" alt="image" src="https://github.com/user-attachments/assets/efc15e83-c1be-4ec8-a2eb-780d936d3919" />
 
 ## `adjust-wps`
 ### Using the output from the above, let's adjust our calculated Windowed Protection Score (`adjust-wps`) using the default parameters described in [`Snyder et al. 2016`](https://doi.org/10.1016/j.cell.2015.11.050). That is, we will adjust the L-WPS result above, which was calculated on 5 kilobase intervals (`-i 5000`), by using a sliding window mean (`--mean`) of 200 bp (`-m 200`), without using a Savitsky-Golay filter (`-S`), and subtracting score across all nucleotides in an interval by the mean of its two 500nt ends (`--subtract-edges`). We will save the output (`-o`) to `tss.hg19.5kb.chr22.wps.adjusted.bw`, using one worker (`-w 1`) and verbose mode (`-v`).
@@ -42,6 +42,6 @@ finaletoolkit adjust-wps \
 
 #### Your output bigWig file should look something like this:
 
-![Visualization of bigWig file in UCSC Genome Browser](https://bananasrlowkeygood.github.io/ftk-tutorial/adjustedwps.png)
+<img width="1433" alt="image" src="https://github.com/user-attachments/assets/12f54bcd-a096-4d50-830a-0c9aa360377d" />
 
 #### What can you do with such a bigWig file? Check out [`agg-bw`](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions#agg-bw)!
