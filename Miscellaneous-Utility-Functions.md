@@ -69,7 +69,7 @@ plt.show()
 We can perform a similar action on our adjusted WPS data from before.
 ```bash
 finaletoolkit agg-bw \
-    tss.hg19.2kb.chr22.wps.adjusted.bw \
+    tss.hg19.25kb.chr22.wps.adjusted.bw \
     tss.hg19.intervals.chr22.bed \
     -o wps_tss.wig \
     --mean \
