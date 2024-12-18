@@ -13,7 +13,7 @@ conda activate FTK
 pip install finaletoolkit
 ```
 
-3. Run `finaletoolkit` in your command-line interface. Your output should look like this:
+3. Run `finaletoolkit --help` in your command-line interface. Your output should look like this:
 
 ```bash
 usage: finaletoolkit [-h] [-v] {coverage,frag-length-bins,frag-length-intervals,cleavage-profile,wps,adjust-wps,delfi,delfi-gc-correct,end-motifs,interval-end-motifs,mds,interval-mds,filter-bam,agg-bw,gap-bed} ...
