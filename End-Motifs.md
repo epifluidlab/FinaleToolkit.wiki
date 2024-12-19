@@ -16,6 +16,7 @@ finaletoolkit end-motifs BH01.hg19.mdups.chr22.bam hg19.2bit \
 
 #### Our TSV output should look something like this:
 ```tsv
+...
 AAATT	0.0009592995774273066
 AACAA	0.0012111236856193225
 AACAC	0.0005582025168567324
