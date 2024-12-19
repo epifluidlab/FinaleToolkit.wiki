@@ -20,6 +20,27 @@ AAATT	0.0009592995774273066
 AACAA	0.0012111236856193225
 AACAC	0.0005582025168567324
 AACAG	0.0007852540545502932
+...
+```
+
+### Now let's say we want to do this but only one one strand (`-B`) and on the negative strand (`-n`)
+```bash
+finaletoolkit end-motifs BH01.hg19.mdups.chr22.bam hg19.2bit \
+  -q 30 \
+  -k 5 \
+  -Bn \
+  -o BH01.chr22.neg.em.tsv \
+  -w 1 \
+  -v
+```
+
+Our results should look like this:
+```tsv
+AAAAA   0.0037266275227639937
+AAAAC   0.0008130111658572833
+AAAAG   0.0012784866972448238
+AAAAT   0.0017660930355443527
+...
 ```
 
 ## `interval-end-motifs`
