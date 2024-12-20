@@ -1,6 +1,10 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
+> [!WARNING]
+> Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
+
+
 ## `wps`
 ### Let's calculate the Windowed Protection Score (`wps`) for +/- 2.5 kilobase windows around transcription start sites (`-i 5000`) with a sliding window of 120bp (`-W 120`) using fragments of size 120bp to 180bp (`-min 120`, `-max 180`) and filter for MAPQ of 30 or greater (`-q 30`). We will specify the chromosome sizes (`-c`) from the hg19 genome. We will save the output (`-o`) to tss.hg19.2kb.chr22.wps.bw, using one worker (`-w 1`) and verbose mode (`-v`).
 
