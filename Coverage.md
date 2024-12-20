@@ -1,6 +1,9 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
+> [!WARNING]
+> Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
+
 ## `coverage`
 ### Let's retrieve the fragment number statistics (`coverage`), normalized (`-n`) for reads per million (`--scale 1000000`) from fragments that have a MAPQ score greater than 40 (`-q 40`), a minimum length of 25bp (`-min 25`), a maximum length of 250bp (`-max 250`) and whose have any overlap (`-p any`) on 100kb intervals across chr22. We will output (`-o`) the BED to 100kb.chr22.coverage.bed, using one worker (`-w 1`) and verbose mode (`-v`).
 
