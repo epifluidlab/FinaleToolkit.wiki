@@ -1,6 +1,10 @@
 > [!NOTE]  
 > The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
 
+> [!WARNING]
+> Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
+
+
 ## `mds`
 ### Let's retrieve the 5' end 5-mer motif diversity score (`mds`) from our [`end-motifs`](https://github.com/epifluidlab/FinaleToolkit/wiki/End-Motifs#end-motifs) results.
 
