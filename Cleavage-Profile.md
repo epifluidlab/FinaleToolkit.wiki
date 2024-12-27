@@ -24,7 +24,7 @@ finaletoolkit cleavage-profile \
 ```
 
 #### Your output bigWig file should look something like this:
+<img width="2559" alt="Visualization of bigWig file in UCSC Genome Browser" src="https://github.com/user-attachments/assets/04cdb30a-1401-40ad-8a29-8954c50b8acc" />
 
-![Visualization of bigWig file in UCSC Genome Browser](https://bananasrlowkeygood.github.io/ftk-tutorial/cleavage-profile.png)
 
 #### What can you do with such a bigWig file? Check out [`agg-bw`](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions#agg-bw)!
