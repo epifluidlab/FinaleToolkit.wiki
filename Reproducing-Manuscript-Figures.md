@@ -5,6 +5,7 @@ The following pages give detailed, step-by-step instructions on generating the s
 * [`3a`](https://github.com/epifluidlab/FinaleToolkit/wiki/3a)
 * [`3b`](https://github.com/epifluidlab/FinaleToolkit/wiki/3b)
 * [`3c and 3d`](https://github.com/epifluidlab/FinaleToolkit/wiki/3c3d)
+* [`3e`](https://github.com/epifluidlab/FinaleToolkit/wiki/3e)
 * [`4a`](https://github.com/epifluidlab/FinaleToolkit/wiki/4a)
 * [`4b`](https://github.com/epifluidlab/FinaleToolkit/wiki/4b)
 * [`4c`](https://github.com/epifluidlab/FinaleToolkit/wiki/4c)
