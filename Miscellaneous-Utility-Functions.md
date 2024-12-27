@@ -63,8 +63,8 @@ plt.tight_layout()
 # Show the plot
 plt.show()
 ```
+![TSS_CP](https://github.com/user-attachments/assets/ac7aeb1e-5014-485f-b4ce-a2b12ea831c8)
 
-![TSS Motifs and the CP](https://bananasrlowkeygood.github.io/ftk-tutorial/TSS_CP.png)
 
 We can perform a similar action on our adjusted WPS data from before.
 ```bash
