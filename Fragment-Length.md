@@ -34,7 +34,7 @@ min	max	count
 ```
 
 #### Our PNG histogram output should look something like this:
-![Histogram](https://bananasrlowkeygood.github.io/ftk-tutorial/chr22.s40Mb.e41Mb.b10.png)
+![Histogram](https://github.com/user-attachments/assets/d8e08bbe-b607-4cf6-9ddd-b5f74941f7fd)
 
 ## `frag-length-intervals`
 ### Let's retrieve the fragment length statistics (`frag-length-intervals`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on 100kb intervals across chr22. We will output (`-o`) the data to 100kb.chr22.bed, using one worker (`-w 1`) and verbose mode (`-v`).
