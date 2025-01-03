@@ -1,9 +1,9 @@
-## `filter-bam`
-### When using a BAM file multiple times for FinaleToolkit functions, it can be helpful to pre-filter the BAM file. Let's filter our BAM file to only contain fragments of length 50bp to 350bp (`-min 50`, `-max 350bp`) and MAPQ 30 or greater (`-q 30`). We will output (`-o`) the result to BH01.hg19.mdups.chr22.filtered.bam, using one worker (`-w 1`) and verbose mode (`-v`).
+## `filter-file`
+### When using a BED/BAM/CRAM file multiple times for FinaleToolkit functions, it can be helpful to pre-filter the file. Let's filter our BAM file to only contain fragments of length 50bp to 350bp (`-min 50`, `-max 350bp`) and MAPQ 30 or greater (`-q 30`). We will output (`-o`) the result to BH01.hg19.mdups.chr22.filtered.bam, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
 # You need to have samtools installed in your environment to be able to run this successfully.
-finaletoolkit filter-bam \
+finaletoolkit filter-file \
     BH01.hg19.mdups.chr22.bam \
     -q 30 \
     -min 50 \
