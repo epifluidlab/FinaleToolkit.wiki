@@ -1,3 +1,10 @@
+> [!NOTE]  
+> The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
+
+> [!WARNING]
+> Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
+
+
 ## `filter-file`
 ### When using a BED/BAM/CRAM file multiple times for FinaleToolkit functions, it can be helpful to pre-filter the file. Let's filter our BAM file to only contain fragments of length 50bp to 350bp (`-min 50`, `-max 350bp`) and MAPQ 30 or greater (`-q 30`). We will output (`-o`) the result to BH01.hg19.mdups.chr22.filtered.bam, using one worker (`-w 1`) and verbose mode (`-v`).
 
