@@ -36,6 +36,51 @@ min	max	count
 #### Our PNG histogram output should look something like this:
 ![Histogram](https://github.com/user-attachments/assets/d8e08bbe-b607-4cf6-9ddd-b5f74941f7fd)
 
+Here’s a wiki-style section you could drop in to document **short reads** alongside the existing `frag-length-bins` tutorial:
+
+---
+
+## Fractions of Short Reads (`--short-frac`)
+
+[TODO] In addition to outputting binned fragment length distributions, `frag-length-bins` can also calculate the fraction of short reads. This flag defaults to S150 if the bp length is not specified. 
+
+### Example: Fraction of short reads ≤150 bp
+
+```bash
+finaletoolkit frag-length-bins BH01.hg19.mdups.chr22.bam \
+  -q 30 \
+  -p midpoint \
+  -min 0 \
+  -max 350 \
+  -c 22 \
+  -S 40000000 \
+  -E 41000000 \
+  -o chr22.s40Mb.e41Mb.shortfrac.tsv \
+  --short-frac 150 \
+  -v
+```
+
+### Example TSV output
+
+```tsv
+min	max	count
+62	71	10
+72	81	22
+82	91	11
+92	101	401
+102	111	3541
+112	121	5065
+short_frac_150	0.42
+```
+
+### Explanation
+
+* The new flag `--short-frac 150` instructs the tool to calculate the fraction of reads ≤150 bp.
+* The result `short_frac_150  0.42` means that 42% of fragments are ≤150 bp.
+* This metric is directly appended to the end of the TSV file, and can be easily parsed for downstream analysis.
+
+---
+
 ## `frag-length-intervals`
 ### Let's retrieve the fragment length statistics (`frag-length-intervals`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on 100kb intervals across chr22. We will output (`-o`) the data to 100kb.chr22.bed, using one worker (`-w 1`) and verbose mode (`-v`).
 
