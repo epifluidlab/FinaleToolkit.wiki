@@ -8,7 +8,7 @@
 * [Usage](https://github.com/epifluidlab/FinaleToolkit/wiki/Usage)
    * [Fragment Length](https://github.com/epifluidlab/FinaleToolkit/wiki/Fragment-Length)
    * [Coverage](https://github.com/epifluidlab/FinaleToolkit/wiki/Coverage)
-   * [End Motifs and Breakpoint motifs](https://github.com/epifluidlab/FinaleToolkit/wiki/End-and-Breakpoint-Motifs)
+   * [End and Breakpoint motifs](https://github.com/epifluidlab/FinaleToolkit/wiki/End-and-Breakpoint-Motifs)
    * [Motif Diversity Score](https://github.com/epifluidlab/FinaleToolkit/wiki/Motif-Diversity-Score)
    * [Windowed Protection Score](https://github.com/epifluidlab/FinaleToolkit/wiki/Windowed-Protection-Score)
    * [DELFI](https://github.com/epifluidlab/FinaleToolkit/wiki/DELFI)
