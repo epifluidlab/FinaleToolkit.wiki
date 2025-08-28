@@ -69,9 +69,6 @@ contig	start	stop	name	count	AAAA	AAAC	AAAG	AAAT	AACA	AACC	AACG	AACT	AAGA	AAGC	A
 22	24400000	24500000	.	66334	0.007688	0.002940	0.004417	0.003935	0.003467	0.002141	0.000256	0.002171	0.003105	0.001734	0.002156	0.001508	0.001930	0.001266	0.002246	0.001930	0.005367	0.003241	0.006286	0.004357	0.005126	0.004055	0.000799	0.005985	0.000106	0.000090	0.000181	0.000181	0.003166	0.003226	0.005156	0.003709	0.004734	0.002261	0.005216	0.003121	0.004477	0.003045	0.000467	0.002970	0.003437	0.002774	0.002970	0.002111	0.001839	0.002216	0.003920	0.002472	0.001975	0.001131	0.001523	0.001342	0.001070	0.000784	0.000075	0.001538	0.001251	0.001025	0.001447	0.001312	0.001236	0.000995	0.000995	0.002382	0.009196	0.003829	0.009030	0.004191	0.008653	0.005231	0.001236	0.006965	0.008065	0.005261	0.009407	0.005035	0.004945	0.004372	0.007613	0.006407	0.012452	0.011472	0.020834	0.012844	0.023171	0.009407	0.002457	0.015543	0.000678	0.000558	0.000362	0.000573	0.007930	0.013417	0.023231	0.013266	0.001070	0.000618	0.001869	0.000859	0.001010	0.001327	0.000181	0.001085	0.000814	0.001070	0.001206	0.000693	0.000588	0.000844	0.002472	0.001236	0.004342	0.002683	0.003573	0.002668	0.004673	0.003467	0.000603	0.004688	0.005849	0.004221	0.005442	0.004779	0.003437	0.003920	0.004402	0.007643	0.005714	0.002819	0.005382	0.003211	0.004402	0.002804	0.000573	0.003105	0.003633	0.002291	0.003829	0.002472	0.002171	0.001658	0.003588	0.002714	0.005186	0.004507	0.008246	0.005141	0.009512	0.006452	0.001523	0.010718	0.000090	0.000286	0.000196	0.000226	0.004673	0.005201	0.010131	0.005970	0.007507	0.004040	0.011020	0.004191	0.009724	0.005578	0.001643	0.008925	0.006452	0.004809	0.004703	0.003452	0.004658	0.004116	0.009000	0.005306	0.001734	0.001085	0.001975	0.001839	0.001915	0.001372	0.000256	0.002397	0.001839	0.001402	0.001930	0.001884	0.002291	0.002291	0.001854	0.004055	0.007327	0.002638	0.004327	0.003920	0.005819	0.003151	0.000362	0.003874	0.003105	0.002307	0.002683	0.002593	0.004417	0.003407	0.004040	0.005834	0.003301	0.003166	0.004839	0.003784	0.004703	0.004131	0.000332	0.004960	0.000030	0.000181	0.000166	0.000060	0.003301	0.005608	0.005563	0.006196	0.006754	0.004070	0.009166	0.005126	0.006965	0.005698	0.000633	0.007221	0.004975	0.004176	0.007266	0.003422	0.006904	0.006181	0.009422	0.008668	0.002065	0.001025	0.001402	0.001613	0.001266	0.000935	0.000045	0.001131	0.001809	0.000995	0.001251	0.001975	0.002533	0.001945	0.001839	0.004734
 ```
 
-> [!WARNING]
-> The following features have not been implemented yet.
-
 ## `breakpoint-motifs`
 
 ### Let's retrieve the 3 bp sequence context (`-k 3`) surrounding the 5' breakpoint of each fragment (`breakpoint-motifs`) from fragments that have a MAPQ score greater than 30 (`-q 30`). We will output (`-o`) the TSV to `BH01.chr22.bp3.tsv`, using one worker (`-w 1`) and verbose mode (`-v`).
@@ -88,40 +85,35 @@ finaletoolkit breakpoint-motifs BH01.hg19.mdups.chr22.bam hg19.2bit \
 #### Our TSV output should look something like this:
 
 ```tsv
-# SAMPLE OUTPUT
-motif	count	frequency
-ACA	1023	0.0123
-ACC	2144	0.0258
-ACG	435	0.0052
-ACT	1966	0.0236
-AGA	841	0.0101
-...
+AAA     0.017671816358608938
+AAC     0.01649464546851365
+AAG     0.017127879710812404
+AAT     0.010514211158893344
+ACA     0.01683699086140895
+ACC     0.025888379008681038
+ACG     0.004205821073849794
+ACT     0.011899302914107008
+AGA     0.01403647986605634
+AGC     0.021342125086030332
 ```
 ---
 
 ## `interval-breakpoint-motifs`
 
-### Let's retrieve the 3 bp sequence context (`-k 3`) surrounding the 5' breakpoint of each fragment within fixed genomic intervals (`interval-breakpoint-motifs`) from fragments that have a MAPQ score greater than 30 (`-q 30`). We will use intervals of 5 Mb (`--bin-size 5000000`), and output (`-o`) the TSV to `BH01.hg19.bp3.5mb.tsv`, with one worker (`-w 1`) and verbose mode (`-v`).
+### Let's retrieve the 3 bp sequence context (`-k 3`) surrounding the 5' breakpoint of each fragment within fixed genomic intervals (`interval-breakpoint-motifs`) from fragments that have a MAPQ score greater than 30 (`-q 30`). We will output (`-o`) the TSV to `BH01.hg19.bp3.5mb.tsv`, with one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
-finaletoolkit interval-breakpoint-motifs BH01.hg19.mdups.chr22.bam hg19.2bit \
+finaletoolkit interval-breakpoint-motifs BH01.hg19.mdups.chr22.bam hg19.2bit 100kb.chr22.bins \
   -q 30 \
   -k 3 \
-  --bin-size 5000000 \
-  -o BH01.hg19.bp3.5mb.tsv \
-  -w 1 \
+  -o BH01.hg19.bp3.tsv \
+  -w 16 \
   -v
 ```
 
 #### Our TSV output should look something like this:
 
 ```tsv
-# SAMPLE OUTPUT
-chrom	start	end	motif	count	frequency
-chr22	0	5000000	ACA	123	0.011
-chr22	0	5000000	ACC	255	0.023
-chr22	0	5000000	ACG	52	0.004
-chr22	0	5000000	ACT	239	0.022
-chr22	5000000	10000000	ACA	98	0.010
-...
+contig  start   stop    name    count   AAA     AAC     AAG     AAT     ACA     ACC     ACG     ACTAGA     AGC     AGG     AGT     ATA     ATC     ATG     ATT     CAA     CAC     CAG     CAT     CCACCC     CCG     CCT     CGA     CGC     CGG     CGT     CTA     CTC     CTG     CTT     GAA     GACGAG     GAT     GCA     GCC     GCG     GCT     GGA     GGC     GGG     GGT     GTA     GTC     GTGGTT     TAA     TAC     TAG     TAT     TCA     TCC     TCG     TCT     TGA     TGC     TGG     TGTTTA     TTC     TTG     TTT
+22      0       100000  .       0       NaN     NaN     NaN     NaN     NaN     NaN     NaN     NaNNaN     NaN     NaN     NaN     NaN     NaN     NaN     NaN     NaN     NaN     NaN     NaN     NaNNaN     NaN     NaN     NaN     NaN     NaN     NaN     NaN     NaN     NaN     NaN     NaN     
 ```
