@@ -36,9 +36,6 @@ min	max	count
 #### Our PNG histogram output should look something like this:
 ![Histogram](https://github.com/user-attachments/assets/d8e08bbe-b607-4cf6-9ddd-b5f74941f7fd)
 
-Here’s a wiki-style section you could drop in to document **short reads** alongside the existing `frag-length-bins` tutorial:
-
----
 
 ## Fractions of Short Reads (`--short-frac`)
 
@@ -72,12 +69,6 @@ min	max	count
 112	121	5065
 short_frac_150	0.42
 ```
-
-### Explanation
-
-* The new flag `--short-frac 150` instructs the tool to calculate the fraction of reads ≤150 bp.
-* The result `short_frac_150  0.42` means that 42% of fragments are ≤150 bp.
-* This metric is directly appended to the end of the TSV file, and can be easily parsed for downstream analysis.
 
 ---
 
