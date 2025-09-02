@@ -1,6 +1,6 @@
 > [!NOTE]  
 > Some of the BAM and tabix-index frag files we have provided for generating figures have been
-> aligned to a version of hg19 where chromosomes do not have a prefix; that is, the first chromosome is
+> aligned to a version of hg19 where chromosomes do not have a prefix; for instance, the first chromosome is
 > "1" instead of "chr1". For more recent reference genomes, such as hg38 and CHM13, all chromosomes will
 > have the "chr" prefix.
 
