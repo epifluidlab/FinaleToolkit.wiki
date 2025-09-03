@@ -1,19 +1,19 @@
 > [!NOTE]  
-> The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
+> The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17036338.svg)](https://doi.org/10.5281/zenodo.17036338)
 
 > [!WARNING]
 > Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
 
 
 ## `end-motifs`
-### Let's retrieve the 5' end 5-mer (`-k 5`) motif frequency (`end-motifs`) from fragments that have a MAPQ score greater than 30 (`-q 30`). We will output (`-o`) to BH01.chr22.em.tsv, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's retrieve the 5' end 5-mer (`-k 5`) motif frequency (`end-motifs`) from fragments that have a MAPQ score greater than 30 (`-q 30`). We will output (`-o`) to BH01.22.em.tsv, using one worker (`-w 1`) and verbose mode (`-v`).
 
 
 ```bash
-finaletoolkit end-motifs BH01.hg19.mdups.chr22.bam hg19.2bit \
+finaletoolkit end-motifs BH01.hg19.mdups.22.bam hg19.2bit \
   -q 30 \
   -k 5 \
-  -o BH01.chr22.em.tsv \
+  -o BH01.22.em.tsv \
   -w 1 \
   -v
 ```
@@ -28,13 +28,13 @@ AACAG	0.0007852540545502932
 ...
 ```
 
-### Now let's say we want to do this but only one one strand (`-B`) and on the negative strand (`-n`)
+### Now let's say we want to do this but only on one strand (`-B`) and on the negative strand (`-n`)
 ```bash
-finaletoolkit end-motifs BH01.hg19.mdups.chr22.bam hg19.2bit \
+finaletoolkit end-motifs BH01.hg19.mdups.22.bam hg19.2bit \
   -q 30 \
   -k 5 \
   -Bn \
-  -o BH01.chr22.neg.em.tsv \
+  -o BH01.22.neg.em.tsv \
   -w 1 \
   -v
 ```
@@ -49,15 +49,15 @@ AAAAT   0.0017660930355443527
 ```
 
 ## `interval-end-motifs`
-### Let's retrieve the 5' end 4-mer (`-k 4`) motif frequency across intervals (`interval-end-motif`) of size 100kb across chr22 from fragments that have a MAPQ score greater than 30 (`-q 30`), are longer than 50 bp (`-min 50`), and shorter than 250bp (`-max 250`). We will output (`-o`) the file to BH01.100kb.chr22.em.tsv, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's retrieve the 5' end 4-mer (`-k 4`) motif frequency across intervals (`interval-end-motif`) of size 100kb across chromosome 22 from fragments that have a MAPQ score greater than 30 (`-q 30`), are longer than 50 bp (`-min 50`), and shorter than 250bp (`-max 250`). We will output (`-o`) the file to BH01.100kb.22.em.tsv, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
-finaletoolkit interval-end-motifs BH01.hg19.mdups.chr22.frag.gz hg19.2bit 100kb.chr22.bins \
+finaletoolkit interval-end-motifs BH01.hg19.mdups.22.frag.gz hg19.2bit 100kb.22.bins \
   -q 30 \
   -k 4 \
   -min 50 \
   -max 250 \
-  -o BH01.100kb.chr22.em.tsv \
+  -o BH01.100kb.22.em.tsv \
   -w 1 \
   -v
 ```
