@@ -1,5 +1,5 @@
 > [!NOTE]  
-> The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
+> The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17036338.svg)](https://doi.org/10.5281/zenodo.17036338)
 
 > [!WARNING]
 > Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
@@ -9,7 +9,7 @@
 ### Let's retrieve the 5' end 5-mer motif diversity score (`mds`) from our [`end-motifs`](https://github.com/epifluidlab/FinaleToolkit/wiki/End-Motifs#end-motifs) results.
 
 ```bash
-finaletoolkit mds BH01.chr22.em.tsv
+finaletoolkit mds BH01.22.em.tsv
 ```
 
 #### Our output should be:
@@ -22,7 +22,7 @@ finaletoolkit mds BH01.chr22.em.tsv
 ### Let's retrieve the 5' end 4-mer motif diversity score across the intervals (`interval-mds`) from our [`interval-end-motifs`](https://github.com/epifluidlab/FinaleToolkit/wiki/End-Motifs#interval-end-motifs) results.
 
 ```bash
-finaletoolkit interval-mds BH01.100kb.chr22.em.tsv BH01.100kb.chr22.mds.tsv 
+finaletoolkit interval-mds BH01.100kb.22.em.tsv BH01.100kb.22.mds.tsv 
 ```
 
 #### Our TSV output should look something like this:
