@@ -1,5 +1,5 @@
 > [!NOTE]  
-> The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
+> The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17036338.svg)](https://doi.org/10.5281/zenodo.17036338)
 
 > [!WARNING]
 > Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
@@ -26,19 +26,19 @@ Our output should look something like this:
 ***
 
 ## `delfi`
-### Let's calculate DELFI (`delfi`) over 100kb bins across chr22, without merging the bins (`--no-merge-bins`), using only fragments with a MAPQ of 30 or greater (`-q 30`). We will use the ENCFF001TDO.bed blacklist file (`--blacklist-file`), with the hg19 gap track (`-g`). We will also output (`-o`) the result to BH01.chr22.delfi.bed, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's calculate DELFI (`delfi`) over 100kb bins across chromosome 22, without merging the bins (`--no-merge-bins`), using only fragments with a MAPQ of 30 or greater (`-q 30`). We will use the ENCFF001TDO.bed blacklist file (`--blacklist-file`), with the hg19 gap track (`-g`). We will also output (`-o`) the result to BH01.22.delfi.bed, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit delfi \
-    BH01.hg19.mdups.chr22.frag.gz \
+    BH01.hg19.mdups.22.frag.gz \
     hg19.chrom.sizes \
     hg19.2bit \
-    100kb.chr22.bins \
+    100kb.22.bins \
     --blacklist-file ENCFF001TDO.bed \
     -g hg19.gap.bed \
     --no-merge-bins \
     -q 30 \
-    -o BH01.chr22.delfi.bed \
+    -o BH01.22.delfi.bed \
     -w 1 \
     -v
 ```
