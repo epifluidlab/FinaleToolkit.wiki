@@ -154,3 +154,4 @@ contig	start	stop	name	mean	median	stdev	min	max	count	s130
 22	17200000	17300000	.	171.75052897135416	171.0	23.779514532605308	67	281	24576	0.039469401041666664
 ...
 ```
+Note that the fractions are generally lower, and that the header changes with the specific fraction specified.
