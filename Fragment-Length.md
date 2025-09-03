@@ -1,14 +1,14 @@
 > [!NOTE]  
-> The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
+> The relevant data used in this tutorial is accessible at: [[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)](https://doi.org/10.5281/zenodo.17036338)
 
 > [!WARNING]
 > Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
 
 ## `frag-length-bins`
-### Let's retrieve the 10bp binned (`--bin-size 10`) distribution of fragment lengths (`frag-length-bins`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on the interval chr22:40000000-41000000 (`-c 22`, `-S 40000000`, `-E 41000000 `). We will output (`-o`) the TSV to chr22.s40Mb.e41Mb.b10.tsv and the histogram (`--histogram_path`) to chr22.s40Mb.e41Mb.b10.png. We will print summary statistics to the output (`-stats`), including a short fraction <= 150 (`-sf 150`). We will run the command in verbose mode (`-v`).
+### Let's retrieve the 10bp binned (`--bin-size 10`) distribution of fragment lengths (`frag-length-bins`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on the interval 22:40000000-41000000 (`-c 22`, `-S 40000000`, `-E 41000000 `). We will output (`-o`) the TSV to 22.s40Mb.e41Mb.b10.tsv and the histogram (`--histogram_path`) to 22.s40Mb.e41Mb.b10.png. We will print summary statistics to the output (`-stats`), including a short fraction <= 150 (`-sf 150`). We will run the command in verbose mode (`-v`).
 
 ```{bash}
-finaletoolkit frag-length-bins data/BH01.hg19.mdups.chr22.bam \
+finaletoolkit frag-length-bins data/BH01.hg19.mdups.22.bam \
   -q 30 \
   --bin-size 10 \
   -p midpoint \
@@ -17,10 +17,10 @@ finaletoolkit frag-length-bins data/BH01.hg19.mdups.chr22.bam \
   -c 22 \
   -S 40000000 \
   -E 41000000 \
-  -o out/chr22.s40Mb.e41Mb.b10.tsv \
+  -o out/22.s40Mb.e41Mb.b10.tsv \
   -stats \
   -sf 150 \
-  --histogram-path chr22.s40Mb.e41Mb.b10.png \
+  --histogram-path 22.s40Mb.e41Mb.b10.png \
   -v
 ```
 
@@ -68,7 +68,7 @@ In addition to outputting binned fragment length distributions, `frag-length-bin
 ### Example: Fraction of short reads ≤150 bp
 
 ```bash
-finaletoolkit frag-length-bins BH01.hg19.mdups.chr22.bam \
+finaletoolkit frag-length-bins BH01.hg19.mdups.22.bam \
   -q 30 \
   -p midpoint \
   -min 0 \
@@ -76,7 +76,7 @@ finaletoolkit frag-length-bins BH01.hg19.mdups.chr22.bam \
   -c 22 \
   -S 40000000 \
   -E 41000000 \
-  -o chr22.s40Mb.e41Mb.shortfrac.tsv \
+  -o 22.s40Mb.e41Mb.shortfrac.tsv \
   --short-frac 150 \
   -v
 ```
@@ -97,15 +97,15 @@ short_frac_150	0.42
 ---
 
 ## `frag-length-intervals`
-### Let's retrieve the fragment length statistics (`frag-length-intervals`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on 100kb intervals across chr22. We will output (`-o`) the data to 100kb.chr22.bed, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's retrieve the fragment length statistics (`frag-length-intervals`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on 100kb intervals across 22. We will output (`-o`) the data to 100kb.22.bed, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
-finaletoolkit frag-length-intervals BH01.hg19.mdups.chr22.cram 100kb.chr22.bins \
+finaletoolkit frag-length-intervals BH01.hg19.mdups.22.cram 100kb.22.bins \
   -q 30 \
   -p midpoint \
   -min 50 \
   -max 350 \
-  -o 100kb.chr22.bed \
+  -o 100kb.22.bed \
   -w 1 \
   -v
 ```
@@ -142,12 +142,12 @@ As you can see, for regions with no coverage (such as at the start and end of ch
 For instance, if we are interested in S130 along with all of the previous parameters, we can use the following command:
 
 ```bash
-finaletoolkit frag-length-intervals BH01.hg19.mdups.chr22.cram 100kb.chr22.bins \
+finaletoolkit frag-length-intervals BH01.hg19.mdups.22.cram 100kb.22.bins \
   -q 30 \
   -p midpoint \
   -min 50 \
   -max 350 \
-  -o 100kb.chr22.bed \
+  -o 100kb.22.bed \
   -w 1 \
   -s 130
   -v
