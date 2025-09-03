@@ -59,7 +59,7 @@ min	max	count
 ```
 
 #### Our PNG histogram output should look something like this:
-<img width="6000" height="4000" alt="image" src="https://github.com/user-attachments/assets/88b29e02-d64b-459d-9731-4444dd2f8033" />
+<img width="1500" height="1000" alt="image" src="https://github.com/user-attachments/assets/88b29e02-d64b-459d-9731-4444dd2f8033" />
 
 ## Fractions of Short Reads (`--short-frac`)
 
