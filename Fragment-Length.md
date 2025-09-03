@@ -61,9 +61,9 @@ min	max	count
 #### Our PNG histogram output should look something like this:
 <img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/88b29e02-d64b-459d-9731-4444dd2f8033" />
 
-## Fractions of Short Reads (`--short-frac`)
+### Fractions of Short Reads (`--short-frac`)
 
-[TODO] In addition to outputting binned fragment length distributions, `frag-length-bins` can also calculate the fraction of short reads. This flag defaults to S150 if the bp length is not specified. 
+In addition to outputting binned fragment length distributions, `frag-length-bins` can also calculate the fraction of short reads. This flag defaults to S150 if the bp length is not specified. 
 
 ### Example: Fraction of short reads ≤150 bp
 
