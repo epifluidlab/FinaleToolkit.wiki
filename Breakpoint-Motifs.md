@@ -6,7 +6,7 @@
 finaletoolkit breakpoint-motifs BH01.hg19.mdups.chr22.bam hg19.2bit \
   -q 30 \
   -k 6 \
-  -o BH01.chr22.bp3.tsv \
+  -o BH01.chr22.bp.tsv \
   -w 1 \
   -v
 ```
@@ -19,7 +19,7 @@ finaletoolkit breakpoint-motifs BH01.hg19.mdups.chr22.bam hg19.2bit \
 finaletoolkit interval-breakpoint-motifs BH01.hg19.mdups.chr22.bam hg19.2bit 100kb.chr22.bins \
   -q 30 \
   -k 6 \
-  -o BH01.hg19.bp3.tsv \
+  -o BH01.hg19.bp.tsv \
   -w 16 \
   -v
 ```
