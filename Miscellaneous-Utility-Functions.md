@@ -1,21 +1,21 @@
 > [!NOTE]  
-> The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14284133.svg)](https://doi.org/10.5281/zenodo.14284133)
+> The relevant data used in this tutorial is accessible at: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17036338.svg)](https://doi.org/10.5281/zenodo.17036338)
 
 > [!WARNING]
 > Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
 
 
 ## `filter-file`
-### When using a BED/BAM/CRAM file multiple times for FinaleToolkit functions, it can be helpful to pre-filter the file. Let's filter our BAM file to only contain fragments of length 50bp to 350bp (`-min 50`, `-max 350bp`) and MAPQ 30 or greater (`-q 30`). We will output (`-o`) the result to BH01.hg19.mdups.chr22.filtered.bam, using one worker (`-w 1`) and verbose mode (`-v`).
+### When using a BED/BAM/CRAM file multiple times for FinaleToolkit functions, it can be helpful to pre-filter the file. Let's filter our BAM file to only contain fragments of length 50bp to 350bp (`-min 50`, `-max 350bp`) and MAPQ 30 or greater (`-q 30`). We will output (`-o`) the result to BH01.hg19.mdups.22.filtered.bam, using one worker (`-w 1`) and verbose mode (`-v`).
 
 ```bash
 # You need to have samtools installed in your environment to be able to run this successfully.
 finaletoolkit filter-file \
-    BH01.hg19.mdups.chr22.bam \
+    BH01.hg19.mdups.22.bam \
     -q 30 \
     -min 50 \
     -max 350 \
-    -o BH01.hg19.mdups.chr22.filtered.bam \
+    -o BH01.hg19.mdups.22.filtered.bam \
     -w 1 \
     -v
 ```
@@ -25,8 +25,8 @@ finaletoolkit filter-file \
 
 ```bash
 finaletoolkit agg-bw \
-    tss.hg19.2kb.chr22.bw \
-    tss.hg19.intervals.chr22.bed \
+    tss.hg19.2kb.22.bw \
+    tss.hg19.intervals.22.bed \
     -o tss.wig \
     --mean \
     -v
@@ -76,8 +76,8 @@ plt.show()
 We can perform a similar action on our adjusted WPS data from before.
 ```bash
 finaletoolkit agg-bw \
-    tss.hg19.25kb.chr22.wps.adjusted.bw \
-    tss.hg19.intervals.chr22.bed \
+    tss.hg19.25kb.22.wps.adjusted.bw \
+    tss.hg19.intervals.22.bed \
     -o wps_tss.wig \
     --mean \
     -v
