@@ -5,10 +5,10 @@
 > Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
 
 ## `frag-length-bins`
-### Let's retrieve the 10bp binned (`--bin-size 10`) distribution of fragment lengths (`frag-length-bins`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on the interval chr22:40000000-41000000 (`-c 22`, `-S 40000000`, `-E 41000000 `). We will output (`-o`) the TSV to chr22.s40Mb.e41Mb.b10.tsv and the histogram (`--histogram_path`) to chr22.s40Mb.e41Mb.b10.png. We will run the command in verbose mode (`-v`).
+### Let's retrieve the 10bp binned (`--bin-size 10`) distribution of fragment lengths (`frag-length-bins`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on the interval chr22:40000000-41000000 (`-c 22`, `-S 40000000`, `-E 41000000 `). We will output (`-o`) the TSV to chr22.s40Mb.e41Mb.b10.tsv and the histogram (`--histogram_path`) to chr22.s40Mb.e41Mb.b10.png. We will print summary statistics to the output (`-stats`), including a short fraction <= 150 (`-sf 150`). We will run the command in verbose mode (`-v`).
 
 ```{bash}
-finaletoolkit frag-length-bins BH01.hg19.mdups.chr22.bam \
+finaletoolkit frag-length-bins data/BH01.hg19.mdups.chr22.bam \
   -q 30 \
   --bin-size 10 \
   -p midpoint \
@@ -17,7 +17,9 @@ finaletoolkit frag-length-bins BH01.hg19.mdups.chr22.bam \
   -c 22 \
   -S 40000000 \
   -E 41000000 \
-  -o chr22.s40Mb.e41Mb.b10.tsv \
+  -o out/chr22.s40Mb.e41Mb.b10.tsv \
+  -stats \
+  -sf 150 \
   --histogram-path chr22.s40Mb.e41Mb.b10.png \
   -v
 ```
@@ -31,11 +33,33 @@ min	max	count
 92	101	401
 102	111	3541
 112	121	5065
+122	131	7656
+132	141	15927
+142	151	27321
+152	161	41631
+162	171	72251
+172	181	65293
+182	191	39332
+192	201	21429
+202	211	11088
+212	221	5960
+222	231	3319
+232	241	2047
+242	251	1598
+252	261	1463
+262	271	1506
+272	281	1556
+#mean: 171.06964104656439
+#median: 170.0
+#stdev: 25.462294153837984
+#min: 62
+#max: 281
+#total count: 328427
+#short fraction (s150): 0.17245537059985933
 ```
 
 #### Our PNG histogram output should look something like this:
-![Histogram](https://github.com/user-attachments/assets/d8e08bbe-b607-4cf6-9ddd-b5f74941f7fd)
-
+<img width="6000" height="4000" alt="image" src="https://github.com/user-attachments/assets/88b29e02-d64b-459d-9731-4444dd2f8033" />
 
 ## Fractions of Short Reads (`--short-frac`)
 
