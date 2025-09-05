@@ -8,7 +8,7 @@
 ### Let's retrieve the 10bp binned (`--bin-size 10`) distribution of fragment lengths (`frag-length-bins`) from fragments that have a MAPQ score greater than 30 (`-q 30`), a minimum length of 50bp (`-min 50`), a maximum length of 350bp (`-max 350`) and whose midpoints (`-p midpoint`) are on the interval 22:40000000-41000000 (`-c 22`, `-S 40000000`, `-E 41000000 `). We will output (`-o`) the TSV to 22.s40Mb.e41Mb.b10.tsv and the histogram (`--histogram_path`) to 22.s40Mb.e41Mb.b10.png. We will print summary statistics to the output (`-stats`), including a short fraction <= 150 (`-sf 150`). We will run the command in verbose mode (`-v`).
 
 ```{bash}
-finaletoolkit frag-length-bins data/BH01.hg19.mdups.22.bam \
+finaletoolkit frag-length-bins BH01.hg19.mdups.22.bam \
   -q 30 \
   --bin-size 10 \
   -p midpoint \
