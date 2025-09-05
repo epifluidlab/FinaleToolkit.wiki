@@ -17,7 +17,7 @@ finaletoolkit frag-length-bins BH01.hg19.mdups.22.bam \
   -c 22 \
   -S 40000000 \
   -E 41000000 \
-  -o out/22.s40Mb.e41Mb.b10.tsv \
+  -o 22.s40Mb.e41Mb.b10.tsv \
   -stats \
   -sf 150 \
   --histogram-path 22.s40Mb.e41Mb.b10.png \
