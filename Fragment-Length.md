@@ -61,39 +61,6 @@ min	max	count
 #### Our PNG histogram output should look something like this:
 <img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/88b29e02-d64b-459d-9731-4444dd2f8033" />
 
-### Fractions of Short Reads (`--short-frac`)
-
-In addition to outputting binned fragment length distributions, `frag-length-bins` can also calculate the fraction of short reads. This flag defaults to S150 if the bp length is not specified. 
-
-### Example: Fraction of short reads ≤150 bp
-
-```bash
-finaletoolkit frag-length-bins BH01.hg19.mdups.22.bam \
-  -q 30 \
-  -p midpoint \
-  -min 0 \
-  -max 350 \
-  -c 22 \
-  -S 40000000 \
-  -E 41000000 \
-  -o 22.s40Mb.e41Mb.shortfrac.tsv \
-  --short-frac 150 \
-  -v
-```
-
-### Example TSV output
-
-```tsv
-min	max	count
-62	71	10
-72	81	22
-82	91	11
-92	101	401
-102	111	3541
-112	121	5065
-short_frac_150	0.42
-```
-
 ---
 
 ## `frag-length-intervals`
