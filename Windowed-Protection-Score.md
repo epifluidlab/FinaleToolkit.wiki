@@ -37,8 +37,7 @@ finaletoolkit adjust-wps \
     hg19.chrom.sizes \
     -i 5000 \
     -o tss.hg19.25kb.22.wps.adjusted.bw \
-    -m 200 \
-    -S \
+    -m 1000 \
     --subtract-edges \
     -w 1 \
     -v
@@ -49,7 +48,8 @@ finaletoolkit adjust-wps \
 <img width="1433" alt="image" src="https://github.com/user-attachments/assets/12f54bcd-a096-4d50-830a-0c9aa360377d" />
 
 More detail for both raw and adjusted L-WPS at one TSS:
-<img width="1432" alt="image" src="https://github.com/user-attachments/assets/9c6b1222-f623-4638-9bc6-96e1e950a58b" />
+<img width="1460" height="354" alt="Screenshot 2026-05-27 at 12 01 11 PM" src="https://github.com/user-attachments/assets/da69a239-3ec9-486d-87f3-c0189eb5c052" />
+
 
 
 #### What can you do with such a bigWig file? Check out [`agg-bw`](https://github.com/epifluidlab/FinaleToolkit/wiki/Miscellaneous-Utility-Functions#agg-bw)!
