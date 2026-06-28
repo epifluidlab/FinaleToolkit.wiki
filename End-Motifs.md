@@ -6,7 +6,7 @@
 
 
 ## `end-motifs`
-### Let's retrieve the 5' end 5-mer (`-k 5`) motif frequency (`end-motifs`) from fragments that have a MAPQ score greater than 30 (`-q 30`). We will output (`-o`) to BH01.22.em.tsv, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's retrieve the 5' end 5-mer (`-k 5`) motif frequency (`end-motifs`) from fragments that have a MAPQ score greater than 30 (`-q 30`). We will output (`-o`) to BH01.22.em.tsv, using one worker (`-t 1`) and verbose mode (`-v`).
 
 
 ```bash
@@ -14,7 +14,7 @@ finaletoolkit end-motifs BH01.hg19.mdups.22.bam hg19.2bit \
   -q 30 \
   -k 5 \
   -o BH01.22.em.tsv \
-  -w 1 \
+  -t 1 \
   -v
 ```
 
@@ -33,9 +33,9 @@ AACAG	0.0007852540545502932
 finaletoolkit end-motifs BH01.hg19.mdups.22.bam hg19.2bit \
   -q 30 \
   -k 5 \
-  -Bn \
+  --strand reverse \
   -o BH01.22.neg.em.tsv \
-  -w 1 \
+  -t 1 \
   -v
 ```
 
@@ -49,16 +49,16 @@ AAAAT   0.0017660930355443527
 ```
 
 ## `interval-end-motifs`
-### Let's retrieve the 5' end 4-mer (`-k 4`) motif frequency across intervals (`interval-end-motif`) of size 100kb across chromosome 22 from fragments that have a MAPQ score greater than 30 (`-q 30`), are longer than 50 bp (`-min 50`), and shorter than 250bp (`-max 250`). We will output (`-o`) the file to BH01.100kb.22.em.tsv, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's retrieve the 5' end 4-mer (`-k 4`) motif frequency across intervals (`interval-end-motif`) of size 100kb across chromosome 22 from fragments that have a MAPQ score greater than 30 (`-q 30`), are longer than 50 bp (`--min-length 50`), and shorter than 250bp (`--max-length 250`). We will output (`-o`) the file to BH01.100kb.22.em.tsv, using one worker (`-t 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit interval-end-motifs BH01.hg19.mdups.22.frag.gz hg19.2bit 100kb.22.bins \
   -q 30 \
   -k 4 \
-  -min 50 \
-  -max 250 \
+  --min-length 50 \
+  --max-length 250 \
   -o BH01.100kb.22.em.tsv \
-  -w 1 \
+  -t 1 \
   -v
 ```
 

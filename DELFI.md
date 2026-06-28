@@ -26,7 +26,7 @@ Our output should look something like this:
 ***
 
 ## `delfi`
-### Let's calculate DELFI (`delfi`) over 100kb bins across chromosome 22, without merging the bins (`--no-merge-bins`), using only fragments with a MAPQ of 30 or greater (`-q 30`). We will use the ENCFF001TDO.bed blacklist file (`--blacklist-file`), with the hg19 gap track (`-g`). We will also output (`-o`) the result to BH01.22.delfi.bed, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's calculate DELFI (`delfi`) over 100kb bins across chromosome 22, without merging the bins (`--no-merge-bins`), using only fragments with a MAPQ of 30 or greater (`-q 30`). We will use the ENCFF001TDO.bed blacklist file (`--blacklist`), with the hg19 gap track (`-g`). We will also output (`-o`) the result to BH01.22.delfi.bed, using one worker (`-t 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit delfi \
@@ -34,12 +34,12 @@ finaletoolkit delfi \
     hg19.chrom.sizes \
     hg19.2bit \
     100kb.22.bins \
-    --blacklist-file ENCFF001TDO.bed \
+    --blacklist ENCFF001TDO.bed \
     -g hg19.gap.bed \
     --no-merge-bins \
     -q 30 \
     -o BH01.22.delfi.bed \
-    -w 1 \
+    -t 1 \
     -v
 ```
 

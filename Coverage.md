@@ -5,20 +5,20 @@
 > Make sure to download the relevant index file for each `.bam` (`.bam.bai` index), `.cram` (`.cram.crai` index), or `.gz` (`.tbi` index).
 
 ## `coverage`
-### Let's retrieve the fragment number statistics (`coverage`), normalized (`-n`) for reads per million (`--scale 1000000`) from fragments that have a MAPQ score greater than 40 (`-q 40`), a minimum length of 25bp (`-min 25`), a maximum length of 250bp (`-max 250`) and whose have any overlap (`-p any`) on 100kb intervals across chromosome 22. We will output (`-o`) the BED to 100kb.22.coverage.bed, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's retrieve the fragment number statistics (`coverage`), normalized (`-n`) for reads per million (`--scale-factor 1000000`) from fragments that have a MAPQ score greater than 40 (`-q 40`), a minimum length of 25bp (`--min-length 25`), a maximum length of 250bp (`--max-length 250`) and whose have any overlap (`-p any`) on 100kb intervals across chromosome 22. We will output (`-o`) the BED to 100kb.22.coverage.bed, using one worker (`-t 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit coverage \
     BH01.hg19.mdups.22.frag.gz \
     100kb.22.bins \
     -n \
-    --scale 1e6 \
+    --scale-factor 1e6 \
     -q 40 \
-    -min 25 \
-    -max 250 \
+    --min-length 25 \
+    --max-length 250 \
     -p any \
     -o 100kb.22.coverage.bed \
-    -w 1 \
+    -t 1 \
     -v
 ```
 

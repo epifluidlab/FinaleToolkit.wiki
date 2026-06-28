@@ -18,11 +18,11 @@ finaletoolkit mds BH01.22.em.tsv
 0.9439263367500222
 ```
 
-## `interval-mds`
-### Let's retrieve the 5' end 4-mer motif diversity score across the intervals (`interval-mds`) from our [`interval-end-motifs`](https://github.com/epifluidlab/FinaleToolkit/wiki/End-Motifs#interval-end-motifs) results.
+## `regional-mds`
+### Let's retrieve the 5' end 4-mer motif diversity score across the intervals (`regional-mds`) from our [`interval-end-motifs`](https://github.com/epifluidlab/FinaleToolkit/wiki/End-Motifs#interval-end-motifs) results.
 
 ```bash
-finaletoolkit interval-mds BH01.100kb.22.em.tsv BH01.100kb.22.mds.tsv 
+finaletoolkit regional-mds BH01.100kb.22.em.tsv BH01.100kb.22.mds.tsv 
 ```
 
 #### Our TSV output should look something like this:

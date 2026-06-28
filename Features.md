@@ -50,7 +50,7 @@ End motifs, specific sequences found at fragment ends, are associated with cleav
 
 ---
 
-### Motif Diversity Score (MDS) ([`mds`](https://github.com/epifluidlab/FinaleToolkit/wiki/Motif-Diversity-Score#mds), [`interval-mds`](https://github.com/epifluidlab/FinaleToolkit/wiki/Motif-Diversity-Score#interval-mds))
+### Motif Diversity Score (MDS) ([`mds`](https://github.com/epifluidlab/FinaleToolkit/wiki/Motif-Diversity-Score#mds), [`regional-mds`](https://github.com/epifluidlab/FinaleToolkit/wiki/Motif-Diversity-Score#regional-mds))
 
 **FinaleToolkit** can calculate the **Motif Diversity Score (MDS)**, a metric introduced by *Jiang et al., 2020*.  
 

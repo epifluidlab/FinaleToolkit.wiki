@@ -6,20 +6,20 @@
 
 
 ## `wps`
-### Let's calculate the Windowed Protection Score (`wps`) for +/- 2.5 kilobase windows around transcription start sites (`-i 5000`) with a sliding window of 120bp (`-W 120`) using fragments of size 120bp to 180bp (`-min 120`, `-max 180`) and filter for MAPQ of 30 or greater (`-q 30`). We will specify the chromosome sizes (`-c`) from the hg19 genome. We will save the output (`-o`) to tss.hg19.2kb.22.wps.bw, using one worker (`-w 1`) and verbose mode (`-v`).
+### Let's calculate the Windowed Protection Score (`wps`) for +/- 2.5 kilobase windows around transcription start sites (`-i 5000`) with a sliding window of 120bp (`-W 120`) using fragments of size 120bp to 180bp (`--min-length 120`, `--max-length 180`) and filter for MAPQ of 30 or greater (`-q 30`). We will specify the chromosome sizes (`--chrom-sizes`) from the hg19 genome. We will save the output (`-o`) to tss.hg19.2kb.22.wps.bw, using one worker (`-t 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit wps \
     BH01.hg19.mdups.22.frag.gz \
     tss.hg19.intervals.22.bed \
-    -c hg19.chrom.sizes \
+    --chrom-sizes hg19.chrom.sizes \
     -i 5000 \
     -W 120 \
-    -min 120 \
-    -max 180\
+    --min-length 120 \
+    --max-length 180\
     -q 30 \
     -o tss.hg19.25kb.22.wps.bw \
-    -w 1 \
+    -t 1 \
     -v
 ```
 
@@ -28,7 +28,7 @@ finaletoolkit wps \
 <img width="1436" alt="image" src="https://github.com/user-attachments/assets/efc15e83-c1be-4ec8-a2eb-780d936d3919" />
 
 ## `adjust-wps`
-### Using the output from the above, let's adjust our calculated Windowed Protection Score (`adjust-wps`) using the default parameters described in [`Snyder et al. 2016`](https://doi.org/10.1016/j.cell.2015.11.050). That is, we will adjust the L-WPS result above, which was calculated on 5 kilobase intervals (`-i 5000`), by using a sliding window mean (`--mean`) of 1000 bp (`-m 1000`), using a Savitsky-Golay filter (`omit -S`), and subtracting score across all nucleotides in an interval by the mean of its two 500nt ends (`--subtract-edges`). We will save the output (`-o`) to `tss.hg19.5kb.22.wps.adjusted.bw`, using one worker (`-w 1`) and verbose mode (`-v`).
+### Using the output from the above, let's adjust our calculated Windowed Protection Score (`adjust-wps`) using the default parameters described in [`Snyder et al. 2016`](https://doi.org/10.1016/j.cell.2015.11.050). That is, we will adjust the L-WPS result above, which was calculated on 5 kilobase intervals (`-i 5000`), by using a sliding window mean (`--mean`) of 1000 bp (`-m 1000`), using a Savitsky-Golay filter (`omit -S`), and subtracting score across all nucleotides in an interval by the mean of its two 500nt ends (`--subtract-edges`). We will save the output (`-o`) to `tss.hg19.5kb.22.wps.adjusted.bw`, using one worker (`-t 1`) and verbose mode (`-v`).
 
 ```bash
 finaletoolkit adjust-wps \
@@ -39,7 +39,7 @@ finaletoolkit adjust-wps \
     -o tss.hg19.25kb.22.wps.adjusted.bw \
     -m 1000 \
     --subtract-edges \
-    -w 1 \
+    -t 1 \
     -v
 ````
 
